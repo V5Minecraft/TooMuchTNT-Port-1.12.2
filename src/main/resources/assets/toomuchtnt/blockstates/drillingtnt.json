@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": { "model": "toomuchtnt:drillingtnt" },
+    "explode=true": { "model": "toomuchtnt:drillingtnt" },
+    "explode=false": { "model": "toomuchtnt:drillingtnt" }
+  }
+}

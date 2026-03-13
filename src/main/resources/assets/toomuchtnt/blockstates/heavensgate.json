@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "normal": { "model": "toomuchtnt:heavensgate" },
+        "explode=true": { "model": "toomuchtnt:heavensgate" },
+        "explode=false": { "model": "toomuchtnt:heavensgate" }
+    }
+}

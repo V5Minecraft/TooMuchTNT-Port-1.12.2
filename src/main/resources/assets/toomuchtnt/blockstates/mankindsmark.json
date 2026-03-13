@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "normal": { "model": "toomuchtnt:mankindsmark" },
+        "explode=true": { "model": "toomuchtnt:mankindsmark" },
+        "explode=false": { "model": "toomuchtnt:mankindsmark" }
+    }
+}

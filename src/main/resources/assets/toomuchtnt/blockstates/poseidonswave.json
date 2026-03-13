@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "normal": { "model": "toomuchtnt:poseidonswave" },
+        "explode=true": { "model": "toomuchtnt:poseidonswave" },
+        "explode=false": { "model": "toomuchtnt:poseidonswave" }
+    }
+}

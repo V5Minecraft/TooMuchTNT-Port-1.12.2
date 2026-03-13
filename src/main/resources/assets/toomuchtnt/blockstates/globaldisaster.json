@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": { "model": "toomuchtnt:globaldisaster" },
+    "explode=true": { "model": "toomuchtnt:globaldisaster" },
+    "explode=false": { "model": "toomuchtnt:globaldisaster" }
+  }
+}

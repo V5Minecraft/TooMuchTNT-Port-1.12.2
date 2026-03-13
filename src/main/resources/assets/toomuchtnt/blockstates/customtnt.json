@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": { "model": "toomuchtnt:customtnt" },
+    "explode=true": { "model": "toomuchtnt:customtnt" },
+    "explode=false": { "model": "toomuchtnt:customtnt" }
+  }
+}

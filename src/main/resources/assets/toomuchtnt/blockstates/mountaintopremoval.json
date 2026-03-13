@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "normal": { "model": "toomuchtnt:mountaintopremoval" },
+        "explode=true": { "model": "toomuchtnt:mountaintopremoval" },
+        "explode=false": { "model": "toomuchtnt:mountaintopremoval" }
+    }
+}

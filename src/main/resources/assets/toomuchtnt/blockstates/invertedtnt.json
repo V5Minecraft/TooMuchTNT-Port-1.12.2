@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": { "model": "toomuchtnt:invertedtnt" },
+    "explode=true": { "model": "toomuchtnt:invertedtnt" },
+    "explode=false": { "model": "toomuchtnt:invertedtnt" }
+  }
+}

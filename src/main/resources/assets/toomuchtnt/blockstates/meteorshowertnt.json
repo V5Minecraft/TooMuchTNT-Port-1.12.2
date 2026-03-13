@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "normal": { "model": "toomuchtnt:meteorshowertnt" },
+        "explode=true": { "model": "toomuchtnt:meteorshowertnt" },
+        "explode=false": { "model": "toomuchtnt:meteorshowertnt" }
+    }
+}

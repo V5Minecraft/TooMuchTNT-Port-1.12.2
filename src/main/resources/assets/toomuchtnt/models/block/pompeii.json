@@ -1,0 +1,9 @@
+{
+    "parent": "block/cube_bottom_top",
+    "textures": {
+        "bottom": "toomuchtnt:blocks/pompeii_bottom",
+    	"top": "toomuchtnt:blocks/pompeii_top",
+        "side": "toomuchtnt:blocks/pompeii"
+    }
+}
+

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": { "model": "toomuchtnt:brickhousetnt" },
+    "explode=true": { "model": "toomuchtnt:brickhousetnt" },
+    "explode=false": { "model": "toomuchtnt:brickhousetnt" }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": { "model": "toomuchtnt:chicxulub" },
+    "explode=true": { "model": "toomuchtnt:chicxulub" },
+    "explode=false": { "model": "toomuchtnt:chicxulub" }
+  }
+}

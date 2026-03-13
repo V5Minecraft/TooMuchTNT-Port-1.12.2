@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "normal": { "model": "toomuchtnt:hellfiretnt" },
+        "explode=true": { "model": "toomuchtnt:hellfiretnt" },
+        "explode=false": { "model": "toomuchtnt:hellfiretnt" }
+    }
+}

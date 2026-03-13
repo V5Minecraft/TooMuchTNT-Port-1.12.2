@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": { "model": "toomuchtnt:tntfirework" },
+    "explode=true": { "model": "toomuchtnt:tntfirework" },
+    "explode=false": { "model": "toomuchtnt:tntfirework" }
+  }
+}

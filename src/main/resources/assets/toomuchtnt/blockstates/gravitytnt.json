@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "normal": { "model": "toomuchtnt:gravitytnt" },
+        "explode=true": { "model": "toomuchtnt:gravitytnt" },
+        "explode=false": { "model": "toomuchtnt:gravitytnt" }
+    }
+}

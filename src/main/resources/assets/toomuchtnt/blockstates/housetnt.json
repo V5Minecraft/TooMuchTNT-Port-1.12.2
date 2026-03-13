@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "normal": { "model": "toomuchtnt:housetnt" },
+    "explode=true": { "model": "toomuchtnt:housetnt" },
+    "explode=false": { "model": "toomuchtnt:housetnt" }
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "normal": { "model": "toomuchtnt:therevolution" },
+        "explode=true": { "model": "toomuchtnt:therevolution" },
+        "explode=false": { "model": "toomuchtnt:therevolution" }
+    }
+}
